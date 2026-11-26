@@ -1,0 +1,19 @@
+# Bases de dados brutas (evita travar o GitHub com arquivos > 100 MB)
+*.csv
+*.zip
+*.rar
+*.7z
+
+# Backups e arquivos temporários do PostgreSQL / Pentaho / Office
+*.log
+*.tmp
+*.bak
+~$*.pptx
+~$*.xlsx
+~$*.docx
+
+# Arquivos de sistema e editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
