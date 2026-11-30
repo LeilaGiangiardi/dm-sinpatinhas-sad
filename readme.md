@@ -2,10 +2,6 @@
 
 Data Mart desenvolvido para a disciplina de **Sistemas de Apoio à Decisão (SAD)** da **UFRPE / UAST** (Profa. Ellen Souza), analisando os **930.442 cadastros** de cães e gatos do **SinPatinhas (MMA)** em **5.398 municípios brasileiros** (2025), cruzados com a base do **IBGE**.
 
-**Autores:**
-* Leila Giangiardi (`leila.giangiardi@ufrpe.br`)
-* Gabriel Michalski (`gabriel.michalski@ufrpe.br`)
-
 ---
 
 ## Tecnologias Utilizadas
